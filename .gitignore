@@ -1,0 +1,6 @@
+secrets.h
+*.pcap
+*.bin
+*.pcapng
+.env
+.pio/
